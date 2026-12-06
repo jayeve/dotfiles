@@ -364,3 +364,6 @@ export PATH="$HOME/bin:$PATH"
 export JAVA_TOOL_OPTIONS="-Djavax.net.ssl.trustStore=$HOME/OpenJDK/jdk-22.jdk/Contents/Home/lib/security/cacerts -Djavax.net.ssl.trustStorePassword=changeit"
 # export PATH="/Users/jevans/.git-ai/bin:$PATH"
 # export BORINGSSL_DIR=/Users/jevans/code/boringssl
+
+# Vite+ bin (https://viteplus.dev)
+. "/Users/jevans/.config/vite-plus/env"

@@ -6,3 +6,6 @@ export DOTFILES_PATH="$HOME/dotfiles.git/master"
 
 # Load local secrets (not tracked in git)
 [ -f "$HOME/.zshenv.local" ] && . "$HOME/.zshenv.local"
+
+# Vite+ bin (https://viteplus.dev)
+. "/Users/jevans/.config/vite-plus/env"
