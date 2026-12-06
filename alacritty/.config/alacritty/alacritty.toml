@@ -52,3 +52,9 @@ decorations = "None"
 key = "Tab"
 mods = "Control"
 chars = "\u001b[9;5u"
+
+# Ctrl+Shift+Tab -> CSI u sequence so tmux can bind it for previous-window
+[[keyboard.bindings]]
+key = "Tab"
+mods = "Control|Shift"
+chars = "\u001b[9;6u"
