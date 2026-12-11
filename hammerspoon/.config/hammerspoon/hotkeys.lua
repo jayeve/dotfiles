@@ -152,8 +152,11 @@ hs.hotkey.bind(hyper, "1", function()
 	hs.application.launchOrFocus(Apps.onepassword)
 end)
 hs.hotkey.bind(hyper, "c", function()
-	hs.application.launchOrFocusByBundleID(PWA_Aps.chat_gpt)
-	-- hs.application.launchOrFocus(Apps.claude)
+	if hs.application.infoForBundleID(PWA_Aps.chat_gpt) then
+		hs.application.launchOrFocusByBundleID(PWA_Aps.chat_gpt)
+	else
+		hs.application.launchOrFocus(Apps.claude)
+	end
 end)
 hs.hotkey.bind(hyper, "a", function()
 	hs.application.launchOrFocus(Apps.alacritty)
